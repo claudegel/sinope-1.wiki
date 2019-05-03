@@ -11,10 +11,8 @@ Sinope-1 contain two custom components:
 * Add support for Custom_updater
 Install the custom_component Custom updater in your HA setup. Add this to your configuration.yaml to be able to track Neviweb and Sinope custom components:
 
-` custom_updater:`
-   `track:`
-     `- components`
-   `component_urls:`
-     `- https://github.com/claudegel/sinope-1/tree/master/custom_components.json`
-
-Then restart HA. 
+custom_updater:
+  track:
+    - components
+  component_urls:
+    - https://github.com/claudegel/sinope-1/tree/master/custom_components.json
