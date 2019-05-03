@@ -2,13 +2,13 @@
 
 Sinope-1 contain two custom components:
 - Neviweb, allow to manage your Sinopetech devices via there web portal.
-- Sinope, allow to manage your Sinopetech devices directly via the GT125 router.
+- Sinope, allow to manage your Sinopetech devices directly via your GT125 router.
 
 ## Changelog:
 
 # 1.0.0
 
-- Add support for the Custom_updater
+- Add support for Custom_updater
 Install the custom_component Custom updater in your HA setup. Add this to your configuration.yaml to be able to track Neviweb and Sinope custom components.
 `custom_updater:
    track:
