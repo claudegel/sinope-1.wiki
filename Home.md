@@ -13,6 +13,6 @@ Install the custom_component Custom updater in your HA setup. Add this to your c
 
 custom_updater:<br>
   track:<br>
-    - components
-  component_urls:
+    - components<br>
+  component_urls:<br>
     - https://github.com/claudegel/sinope-1/tree/master/custom_components.json
